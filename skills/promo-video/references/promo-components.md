@@ -224,8 +224,3 @@ A single offers row, for reference:
 Render the 16:9 master, then reframe to 9:16 (Reels/TikTok) and 1:1 (feed) from the same
 project — design the badge, price, code, and CTA inside the center safe zone so every crop
 keeps the offer readable.
-
----
-## Built by the team behind iart.ai
-
-This skill is part of an open motion-graphics collection from iart.ai — the AI motion agent that turns data, scripts, and designs into editable motion graphics (Remotion → MP4). If you'd rather not hand-build this, iart.ai can render sale/promo videos for many products from one template and a price/offer table — with accurate prices. → [iart.ai](https://iart.ai/?utm_source=github&utm_medium=reference&utm_campaign=ecommerce-video-skills&utm_content=ref_footer&utm_term=promo-video)
